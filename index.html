@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CPU Scheduling Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>⚙️ CPU Scheduling Simulator</h1>
+  <p>OS Mini Project</p>
+</header>
+
+<main class="container">
+
+  <section class="card">
+    <label>Number of Processes</label>
+    <div class="row">
+      <input type="number" id="processCount" min="1" value="3">
+      <button onclick="createInputs()">Create</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Process Details</h3>
+    <div id="errorMsg" class="error-msg"></div>
+    <div id="processInputs"></div>
+  </section>
+
+  <section class="card">
+    <label>Algorithm</label>
+    <div class="row">
+      <select id="algorithm">
+        <option value="FCFS">FCFS</option>
+        <option value="SJF_NP">SJF (Non-Preemptive)</option>
+        <option value="SJF_P">SJF (Preemptive)</option>
+        <option value="PRIORITY_NP">Priority (Non-Preemptive)</option>
+        <option value="PRIORITY_P">Priority (Preemptive)</option>
+        <option value="RR">Round Robin</option>
+      </select>
+
+      <input type="number" id="quantum" placeholder="Time Quantum" style="display:none">
+
+      <button onclick="simulate()">Simulate</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>📊 Gantt Chart</h2>
+    <div id="ganttChart"></div>
+  </section>
+
+  <section class="card">
+    <h2>📋 Results</h2>
+    <table id="resultTable">
+      <thead>
+        <tr>
+          <th>Process</th>
+          <th>Arrival</th>
+          <th>Burst</th>
+          <th>Priority</th>
+          <th>Completion</th>
+          <th>Turnaround</th>
+          <th>Waiting</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="stats">
+      <div id="totalTime"></div>
+      <div id="avgWT"></div>
+      <div id="avgTAT"></div>
+      <div id="cpuUtil"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2025 CPU Scheduling Simulator
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
