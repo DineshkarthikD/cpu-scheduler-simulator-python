@@ -76,11 +76,8 @@ Metrics Module – Computes scheduling performance values
 
 UI Rendering Module – Dynamically updates results and charts
 
-📂 Project Structure
-├── index.html        # Application structure
-├── style.css         # UI styling & responsive design
-├── script.js         # Scheduling algorithms & logic
-└── README.md         # Project documentation
+<img width="579" height="579" alt="image" src="https://github.com/user-attachments/assets/8f588672-5f38-4c9d-bf5f-a24c33011807" />
+
 
 🛠️ Technology Stack
 
@@ -103,7 +100,7 @@ Steps
 
 Clone the repository:
 
-git clone https://github.com/your-username/cpu-scheduling-simulator.git
+git clone https://github.com/DineshkarthikD/cpu-scheduling-simulator.git
 
 
 Open the project folder:
@@ -142,4 +139,5 @@ Multiprocessor scheduling simulation
 ⚠️ Disclaimer
 
 This project is a simulation and visualization tool intended for educational purposes.
+
 It does not interact with real operating system kernels or hardware-level scheduling.
