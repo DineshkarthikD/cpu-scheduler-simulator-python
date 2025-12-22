@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c1c3c);
+  background-size: 400% 400%;
+  animation: bgMove 12s ease infinite;
+}
+
+@keyframes bgMove {
+  0% {background-position:0% 50%;}
+  50% {background-position:100% 50%;}
+  100% {background-position:0% 50%;}
+}
+
+header {
+  text-align: center;
+  padding: 35px;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #5b6cff;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #3f51ff;
+  transform: scale(1.05);
+}
+
+.error-msg {
+  color: #ff3b3b;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: none;
+}
+
+input.error {
+  border: 2px solid #ff3b3b;
+}
+
+#ganttChart {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+.gantt-block {
+  min-width: 120px;
+  height: 80px;
+  background: linear-gradient(135deg,#00c853,#1de9b6);
+  border-radius: 16px;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  animation: slideFade 0.5s ease forwards;
+}
+
+@keyframes slideFade {
+  from {opacity:0; transform:translateY(30px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+.gantt-block:hover {
+  transform: scale(1.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+th {
+  background: #5b6cff;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.stats div {
+  background: #5b6cff;
+  color: white;
+  padding: 14px;
+  border-radius: 14px;
+  flex: 1;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: white;
+}
